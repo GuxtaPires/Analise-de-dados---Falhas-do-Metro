@@ -1,119 +1,160 @@
-# 🚇 São Paulo Rail Reliability Analytics | Python & Power BI
-
 <p align="center">
-  <img src="https://img.shields.io/badge/Python-Data%20Analytics-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/Pandas-Data%20Analysis-150458?style=for-the-badge&logo=pandas&logoColor=white" />
-  <img src="https://img.shields.io/badge/GeoPandas-Geospatial%20Analytics-139C5A?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/SQL-Data%20Management-4479A1?style=for-the-badge&logo=postgresql&logoColor=white" />
-  <img src="https://img.shields.io/badge/Power%20BI-Analytics-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&height=180&color=0:0d1117,55:35156b,100:813dd1&text=SP%20Rail%20Reliability%20Analytics&fontColor=ffffff&fontSize=38&fontAlignY=40&desc=Data%20Analytics%20%7C%20Geospatial%20%7C%20Python%20%7C%20GeoPandas%20%7C%20Power%20BI&descAlignY=62&descSize=16" width="100%" alt="São Paulo Rail Reliability Analytics"/>
 </p>
 
-## 📌 Sobre o projeto
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-Data_Analytics-813dd1?style=for-the-badge&logo=python&logoColor=white"/>
+  <img src="https://img.shields.io/badge/GeoPandas-Geospatial_Analytics-813dd1?style=for-the-badge&logo=python&logoColor=white"/>
+  <img src="https://img.shields.io/badge/SQL-Data_Management-813dd1?style=for-the-badge&logo=postgresql&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Power_BI-Analytics-813dd1?style=for-the-badge&logo=powerbi&logoColor=white"/>
+</p>
 
-O **São Paulo Rail Reliability Analytics** é um projeto de Data Analytics e Geospatial Analytics voltado à análise de falhas e ocorrências no sistema metroferroviário de São Paulo.
-
-O objetivo é explorar dados de ocorrências operacionais para identificar padrões, compreender a distribuição das falhas e analisar os principais pontos críticos da rede.
-
-Além da análise estatística e temporal, o projeto busca integrar informações geográficas para representar linhas, estações e ocorrências em um mapa interativo.
-
-A iniciativa combina técnicas de preparação e análise de dados, geoprocessamento e Business Intelligence para transformar dados operacionais em informações relevantes sobre a confiabilidade do transporte ferroviário.
-
-## 🎯 Objetivos
-
-- Analisar padrões de falhas e ocorrências na rede metroferroviária.
-- Identificar linhas e estações com maior concentração de ocorrências.
-- Investigar períodos e horários com maior incidência de falhas.
-- Analisar os tipos e a duração das ocorrências.
-- Explorar a distribuição geográfica dos eventos.
-- Identificar possíveis pontos críticos da rede.
-- Desenvolver visualizações geográficas e dashboards interativos.
-
-## 🛠️ Tecnologias e ferramentas
-
-| Tecnologia | Aplicação |
-|---|---|
-| Python | Desenvolvimento e análise dos dados |
-| Pandas | Manipulação e tratamento de dados |
-| NumPy | Operações numéricas |
-| GeoPandas | Análise e processamento de dados geográficos |
-| SQL | Consulta e gerenciamento de dados |
-| Power BI | Desenvolvimento dos dashboards |
-| Git e GitHub | Versionamento e documentação |
-
-## 📊 Estrutura da solução
-
-O projeto está planejado para contemplar quatro áreas principais:
-
-### 1. Análise operacional
-
-- Quantidade de ocorrências por linha.
-- Identificação das estações mais afetadas.
-- Distribuição por tipo de ocorrência.
-- Análise da duração das falhas.
-- Comparação entre linhas e estações.
-
-### 2. Análise temporal
-
-- Distribuição de ocorrências por horário.
-- Comparação por dia da semana.
-- Identificação dos períodos com maior concentração de falhas.
-- Evolução temporal das ocorrências.
-- Identificação de padrões recorrentes.
-
-### 3. Geospatial Analytics
-
-- Representação geográfica das linhas.
-- Localização das estações.
-- Distribuição espacial das ocorrências.
-- Identificação de concentrações geográficas.
-- Mapeamento dos principais pontos críticos da rede.
-
-### 4. Dashboard Power BI
-
-- Indicadores gerais de ocorrências.
-- Ranking de linhas e estações.
-- Distribuição por tipo de ocorrência.
-- Análise temporal das falhas.
-- Duração das ocorrências.
-- Mapa interativo da rede metroferroviária.
-- Identificação de pontos críticos.
-
-## 🔄 Processo de desenvolvimento
-
-O projeto será desenvolvido seguindo as seguintes etapas:
-
-1. **Data Collection:** coleta e organização dos dados públicos relacionados ao sistema metroferroviário.
-2. **Data Cleaning:** tratamento de inconsistências, valores ausentes e padronização das informações.
-3. **Exploratory Data Analysis:** investigação de padrões operacionais, temporais e estatísticos.
-4. **Geospatial Analysis:** integração e processamento de informações geográficas utilizando GeoPandas.
-5. **Data Modeling:** estruturação dos dados e desenvolvimento do modelo analítico.
-6. **Visualization:** construção de dashboards e mapas interativos no Power BI.
-7. **Insights:** identificação e documentação dos principais padrões e pontos críticos encontrados.
-
-## 🌐 Fonte de dados
-
-O projeto utilizará dados públicos relacionados às ocorrências e à infraestrutura do sistema metroferroviário de São Paulo.
-
-As fontes específicas, a disponibilidade das informações geográficas e os períodos de cobertura serão documentados durante a etapa de coleta e estruturação dos dados.
-
-## 📌 Status do projeto
-
-🚧 **Em desenvolvimento**
-
-Atualmente, o projeto está em fase de planejamento e definição das fontes de dados.
-
-As próximas etapas contemplam a coleta e preparação das informações, análise exploratória, integração dos dados geográficos e desenvolvimento do dashboard no Power BI.
-
-Novas análises, funcionalidades e visualizações serão adicionadas conforme a evolução do desenvolvimento.
-
-## 👨‍💻 Autor
-
-**Gustavo Pires**
-
-Profissional de tecnologia com interesse em Business Intelligence, Data Analytics, Engenharia de Dados, Geospatial Analytics e automação de processos.
-
-- GitHub: [Gustavo Pires](https://github.com/SEU-USUARIO)
+<p align="center">
+  <b>Projeto de Data Analytics e Geospatial Analytics desenvolvido com Python, GeoPandas, SQL e Power BI para mapear e analisar falhas, ocorrências operacionais e pontos críticos do sistema metroferroviário de São Paulo.</b>
+</p>
 
 ---
 
-*Projeto desenvolvido para fins educacionais e de portfólio, utilizando conceitos de Data Analytics, Geospatial Analytics e Business Intelligence.*
+## 📌 Sobre o projeto
+
+O **São Paulo Rail Reliability Analytics** é um projeto de Data Analytics e Geospatial Analytics voltado à análise de falhas, interrupções e ocorrências operacionais no sistema metroferroviário de São Paulo.
+
+A iniciativa combina técnicas de preparação de dados, análise estatística e temporal, geoprocessamento (para representar linhas e estações espacialmente) e Business Intelligence para transformar registros públicos operacionais em indicadores claros sobre a confiabilidade do transporte ferroviário. *(Status atual: 🚧 Em desenvolvimento — etapa de planejamento e definição das fontes de dados).*
+
+---
+
+## 🎯 Objetivos
+
+- Analisar padrões de falhas e ocorrências operacionais na rede metroferroviária de São Paulo.
+- Identificar as linhas e estações com maior concentração e impacto de ocorrências.
+- Investigar períodos, faixas horárias e dias da semana com maior incidência de falhas.
+- Avaliar a tipologia e a duração média das interrupções operacionais.
+- Integrar dados espaciais para mapear a distribuição geográfica das ocorrências e pontos críticos da rede.
+- Desenvolver mapas interativos e dashboards executivos no Power BI para visualização dos resultados.
+
+---
+
+## 🛠️ Tecnologias utilizadas
+
+| Tecnologia | Aplicação |
+|---|---|
+| **Python** | Linguagem principal para coleta, tratamento e análise exploratória dos dados |
+| **Pandas & NumPy** | Manipulação de bases, tratamento de datas/horários e cálculos estatísticos |
+| **GeoPandas** | Processamento de dados geoespaciais (shapefiles/GeoJSON de linhas e estações) |
+| **SQL** | Estruturação, consulta e gerenciamento das bases analíticas |
+| **Power BI** | Modelagem e construção dos dashboards e mapas interativos |
+| **Git & GitHub** | Controle de versão e documentação do portfólio |
+
+---
+
+## 🏗️ Arquitetura e estrutura
+
+A solução organiza o fluxo de análise desde a coleta de dados públicos até a camada visual em quatro pilares principais:
+
+- **Análise Operacional:** Volumetria de ocorrências por linha, ranking das estações mais afetadas, distribuição por categoria de falha e análise de duração das interrupções.
+- **Análise Temporal:** Distribuição de ocorrências por faixa horária, comparativo por dia da semana, evolução histórica e identificação de sazonalidades e padrões recorrentes.
+- **Geospatial Analytics (`GeoPandas`):** Representação espacial das linhas metroferroviárias, geolocalização das estações, cruzamento espacial das ocorrências e mapeamento de gargalos geográficos.
+- **Dashboard Power BI:** Painel interativo reunindo indicadores gerais de confiabilidade, rankings operacionais, curvas temporais, duração das falhas e mapa interativo da rede.
+
+<pre>
+sp-rail-reliability-analytics/
+├── data/
+│   ├── raw/                        # Bases brutas de ocorrências e arquivos geográficos (GeoJSON/Shapefile)
+│   └── processed/                  # Tabelas tratadas e camadas espaciais prontas para análise
+├── notebooks/
+│   ├── 01_data_cleaning_eda.ipynb
+│   └── 02_geospatial_analysis.ipynb
+├── sql/
+│   └── queries_analiticas.sql      # Consultas SQL para estruturação e extração de métricas
+├── powerbi/
+│   └── sp-rail-reliability.pbix    # Dashboard interativo e mapa da rede metroferroviária
+└── README.md                       # Documentação do repositório
+</pre>
+
+---
+
+## ⚙️ Pré-requisitos
+
+Para executar os notebooks, consultas e abrir o dashboard localmente, é necessário ter:
+
+- **Python 3.8** ou superior instalado.
+- **Jupyter Notebook**, **JupyterLab** ou **Visual Studio Code** com suporte a arquivos `.ipynb`.
+- Bibliotecas Python: `pandas`, `numpy` e `geopandas` (e suas dependências espaciais como `shapely` e `pyproj`).
+- **Microsoft Power BI Desktop** instalado (Windows) para visualizar e editar o arquivo `.pbix`.
+- Git instalado para clonar o repositório.
+
+---
+
+## 🚀 Como executar o projeto
+
+### 1. Clone o repositório
+
+<pre>
+git clone https://github.com/GuxtaPires/sp-rail-reliability-analytics.git
+</pre>
+
+### 2. Acesse a pasta do projeto
+
+<pre>
+cd sp-rail-reliability-analytics
+</pre>
+
+### 3. Instale as dependências e execute os notebooks
+
+<pre>
+pip install pandas numpy geopandas jupyter
+</pre>
+
+Inicie o ambiente Jupyter e execute os notebooks na ordem do pipeline (**Limpeza & EDA** seguido de **Análise Geoespacial**) para gerar as bases tratadas em `data/processed/`.
+
+### 4. Abra o dashboard no Power BI
+
+Navegue até a pasta `powerbi/` e abra o arquivo `.pbix` no **Power BI Desktop** para explorar os indicadores operacionais, temporais e o mapa interativo das linhas e estações.
+
+---
+
+## 📚 Conhecimentos aplicados
+
+O desenvolvimento deste projeto envolve conceitos essenciais de Análise de Dados, Geoprocessamento e Business Intelligence:
+
+- Limpeza, padronização e análise exploratória de séries temporais de eventos operacionais com **Pandas**.
+- Geoprocessamento, manipulação de sistemas de coordenadas (CRS) e junções espaciais com **GeoPandas**.
+- Modelagem relacional e consultas analíticas em **SQL**.
+- Visualização de dados geográficos e construção de dashboards interativos no **Power BI**.
+- Storytelling com dados aplicado à mobilidade urbana e confiabilidade operacional.
+
+---
+
+## 🔮 Possíveis evoluções
+
+- Finalização da etapa de coleta de dados públicos históricos, processamento geoespacial e publicação do dashboard completo.
+- Integração com dados meteorológicos (chuvas e alagamentos) para correlacionar eventos climáticos com falhas na rede ferroviária.
+- Automatização da coleta de boletins operacionais diários via script em Python.
+- Publicação do relatório no **Power BI Service** com link web interativo para navegação direta no navegador.
+
+---
+
+## 👨‍💻 Desenvolvedor
+
+**Gustavo Pires**
+
+Estudante e profissional da área de tecnologia, com interesse em desenvolvimento de software, análise de dados, Business Intelligence e automação de processos.
+
+<p align="left">
+  <a href="https://github.com/GuxtaPires">
+    <img src="https://img.shields.io/badge/GitHub-813dd1?style=for-the-badge&logo=github&logoColor=white"/>
+  </a>
+  <a href="https://www.linkedin.com/in/gustavodasilvapires">
+    <img src="https://img.shields.io/badge/LinkedIn-813dd1?style=for-the-badge&logo=linkedin&logoColor=white"/>
+  </a>
+</p>
+
+---
+
+<p align="center">
+  <i>Projeto desenvolvido para fins educacionais e de portfólio, aplicando conceitos de Data Analytics, Geospatial Analytics e Business Intelligence.</i>
+</p>
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&height=100&color=0:813dd1,55:35156b,100:0d1117&section=footer" width="100%" alt="Footer"/>
+</p>
